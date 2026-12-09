@@ -1,0 +1,8 @@
+name: greet
+on: pull_request
+permissions: write-all
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Thanks for ${{ github.head_ref }}"
